@@ -1,0 +1,3 @@
+
+Rut: 22.222.222-2| Nombre: asf| Hora de ingreso:12:00 ATRASADO
+Rut: 22.222.222-2| Nombre: sdf| Hora de ingreso:08:00
